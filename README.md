@@ -44,10 +44,7 @@ LSCC_V4_Reproduction/
 │   ├── results.csv
 │   ├── sensitivity.csv
 │   └── ...（生成的 PNG 图表）
-└── reference/
-    ├── original_calculation.py
-    ├── LSCC_four_sample_results.csv
-    └── ...（报告存档图表）
+
 ```
 
 `run_analysis.py` 是唯一需要运行的主程序。`reference/original_calculation.py` 是历史计算脚本，不需要执行。主程序在 Step 4 中读取 `reference/LSCC_four_sample_results.csv` 进行数值一致性检查，请保留该文件。
