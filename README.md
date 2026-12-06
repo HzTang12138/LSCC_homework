@@ -174,3 +174,4 @@ python run_analysis.py
 - Taylor, L. A., et al. (2001). Lunar mare soils: Space weathering and the major effects of surface-correlated nanophase Fe. *Journal of Geophysical Research: Planets*, 106, 27985–27999. https://doi.org/10.1029/2000JE001402
 
 本项目用于课程学习与科研方法复现。原始数据及经验模型的贡献归于相应研究团队；使用时请引用原始数据来源及文献。公开再分发第三方数据或图件前，请确认其使用条款。
+后记：我一开始只想着点采样，ChatGPT告诉我试一下高斯采样和矩形采样，结果还真有点让我意外。我在报告里写了很多采样的东西，稍微有些偏离主题。不过这个作业非常有意思。
